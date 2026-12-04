@@ -1,0 +1,29 @@
+# Patient data: never commit
+data/*
+!data/README.md
+*.dcm
+*.dicom
+
+# Model outputs and weights
+runs/
+weights/
+*.pt
+*.pth
+*.onnx
+
+# Third-party code cloned locally
+third_party/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
