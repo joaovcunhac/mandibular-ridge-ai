@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ridgeai"
+version = "0.0.1"
+description = "Classification of edentulous mandibular ridges on panoramic radiographs"
+readme = "README.md"
+license = { text = "GPL-3.0-only" }
+requires-python = ">=3.9"
+authors = [{ name = "João Victor Cunha Cordeiro" }]
+dependencies = ["pandas>=1.5", "scikit-learn>=1.3"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+ridgeai-split = "ridgeai.split:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
