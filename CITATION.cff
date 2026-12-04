@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Mandibular Ridge AI: classification of edentulous mandibular ridges on panoramic radiographs"
+type: software
+authors:
+  - family-names: Cordeiro
+    given-names: João Victor Cunha
+    affiliation: "Piracicaba Dental School, University of Campinas (FOP/UNICAMP)"
+license: GPL-3.0-only
+repository-code: "https://github.com/joaovcunhac/mandibular-ridge-ai"
+version: 0.0.1
+keywords:
+  - dentistry
+  - prosthodontics
+  - panoramic radiograph
+  - deep learning
+  - YOLOv7
