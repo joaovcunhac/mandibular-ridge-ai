@@ -1,0 +1,8 @@
+# YOLOv7 dataset config. Paths are produced by `ridgeai-split`.
+train: data/splits/train.txt
+val: data/splits/val.txt
+test: data/splits/test.txt
+
+# TODO: set the number of classes and their names (same order as the label files)
+nc: 0
+names: []
